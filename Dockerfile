@@ -1,4 +1,4 @@
-FROM openjdk:6-jre
+FROM azul/zulu-openjdk-debian:6-latest
 ENV CATALINA_HOME /usr/local/tomcat
 ENV PATH $CATALINA_HOME/bin:$PATH
 RUN apt-get update && apt-get install -y wget && rm -rf /var/lib/apt/lists/*
